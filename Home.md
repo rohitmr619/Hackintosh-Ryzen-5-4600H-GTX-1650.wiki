@@ -28,11 +28,7 @@ This repository provides EFI configurations and instructions to install macOS on
    - Navigate to the `EFI` folder which contains the necessary OpenCore bootloader configuration.
 
 2. **Create Bootable USB Drive:**
-   - Format a USB drive to Mac OS Extended (Journaled) with GUID partition map scheme.
-   - Use `createinstallmedia` tool to create a bootable macOS installer:
-     ```
-     sudo /Applications/Install\ macOS\ [Your Version].app/Contents/Resources/createinstallmedia --volume /Volumes/MyVolume
-     ```
+   - Format a USB device for installation using the Dortania guide. 
 
 3. **Replace EFI Folder:**
    - Mount the EFI partition of the USB drive.
@@ -42,6 +38,9 @@ This repository provides EFI configurations and instructions to install macOS on
    - Disable Secure Boot.
    - Set SATA mode to AHCI.
    - Disable dGPU (Nvidia GTX 1650) in BIOS.
+   - use smokeless UMAF to use integrated Radeon graphics, set to 2GB.
+
+
 
 5. **Install macOS:**
    - Boot from the USB drive.
